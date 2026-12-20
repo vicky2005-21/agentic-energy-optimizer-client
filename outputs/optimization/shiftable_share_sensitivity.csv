@@ -1,0 +1,7 @@
+shiftable_share_pct,shift_fraction,cost_saving_pct_mean,co2_reduction_pct_mean,cost_saving_shift_only_mean,co2_saving_shift_only_mean,constraint_pass_rate_pct,median_solve_ms
+5.0,0.05,2.87,2.2,0.89,0.22,100.0,4.82
+10.0,0.1,3.87,2.47,1.88,0.48,100.0,4.77
+15.0,0.15,4.83,2.72,2.84,0.73,100.0,4.84
+20.0,0.2,5.79,2.97,3.79,0.97,100.0,5.26
+25.0,0.25,6.74,3.2,4.74,1.2,100.0,4.83
+30.0,0.3,7.67,3.43,5.67,1.43,100.0,4.81

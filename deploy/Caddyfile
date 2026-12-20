@@ -1,0 +1,6 @@
+# Automatic HTTPS (free Let's Encrypt certificate) in front of the app.
+# Replace the domain below with yours; its DNS A-record must point to this server.
+energy.example.com {
+    encode gzip
+    reverse_proxy app:8501
+}

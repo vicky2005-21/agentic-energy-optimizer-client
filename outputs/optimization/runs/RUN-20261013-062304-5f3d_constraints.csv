@@ -1,0 +1,8 @@
+constraint,description,limit,observed,margin,status,binding,hours_binding
+min_operating_load,Load never drops below the minimum operating load,145.198,209.38664888584998,64.18864888584997,PASS,False,0
+max_operating_load,Load never exceeds equipment maximum,3293.4485,1267.543071515081,2025.905428484919,PASS,False,0
+peak_cap,Load never exceeds the peak demand cap,2863.8682,1267.543071515081,1596.3251284849189,PASS,False,0
+daily_energy_budget,Total daily energy stays within the upper energy band,9595.21191,9218.929090910711,376.28281908928875,PASS,False,0
+ramp_limit,Hour-to-hour change never exceeds the ramp limit,3384.7993,956.8959537881864,2427.9033462118136,PASS,False,0
+shiftable_load,Hourly change from baseline stays within the shiftable share,63.67974000000001,63.67973927970951,7.202905010217364e-07,PASS,True,23
+production_preservation,Total daily energy stays above the production floor,9218.92909,9218.929090910711,9.107116056839004e-07,PASS,True,1

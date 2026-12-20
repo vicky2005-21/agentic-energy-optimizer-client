@@ -1,0 +1,328 @@
+{
+  "plants": [
+    "steel",
+    "cement_1",
+    "paper"
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "days": 120,
+  "warmup_days": 60,
+  "overall_mean_std": {
+    "runtime_s": {
+      "mean": 24.649,
+      "std": 0.726
+    },
+    "base_wape": {
+      "mean": 18.303,
+      "std": 13.581
+    },
+    "adapt_wape": {
+      "mean": 17.834,
+      "std": 14.218
+    },
+    "base_cov80_err": {
+      "mean": 14.13,
+      "std": 6.145
+    },
+    "adapt_cov80_err": {
+      "mean": 0.45,
+      "std": 0.286
+    },
+    "adapt_cov95": {
+      "mean": 94.817,
+      "std": 0.064
+    },
+    "base_prom_mae": {
+      "mean": 4.979,
+      "std": 4.118
+    },
+    "adapt_cal_mae": {
+      "mean": 5.516,
+      "std": 3.582
+    },
+    "adapt_raw_mae": {
+      "mean": 6.191,
+      "std": 4.714
+    },
+    "base_real_usd": {
+      "mean": 23.673,
+      "std": 17.02
+    },
+    "adapt_real_usd": {
+      "mean": 18.477,
+      "std": 13.613
+    },
+    "base_appr_usd": {
+      "mean": 3.893,
+      "std": 2.358
+    },
+    "adapt_appr_usd": {
+      "mean": 8.842,
+      "std": 5.797
+    },
+    "base_limits_ok": {
+      "mean": 97.777,
+      "std": 2.204
+    },
+    "adapt_limits_ok": {
+      "mean": 85.091,
+      "std": 6.826
+    },
+    "base_appr_pct": {
+      "mean": 20.372,
+      "std": 10.582
+    },
+    "adapt_appr_pct": {
+      "mean": 58.24,
+      "std": 6.876
+    },
+    "base_regret": {
+      "mean": 83.046,
+      "std": 12.569
+    },
+    "adapt_regret": {
+      "mean": 38.874,
+      "std": 6.767
+    }
+  },
+  "by_plant": {
+    "cement_1": {
+      "runtime_s": {
+        "mean": 25.218,
+        "std": 0.545
+      },
+      "base_wape": {
+        "mean": 13.556,
+        "std": 0.0
+      },
+      "adapt_wape": {
+        "mean": 12.223,
+        "std": 0.0
+      },
+      "base_cov80_err": {
+        "mean": 18.85,
+        "std": 0.0
+      },
+      "adapt_cov80_err": {
+        "mean": 0.62,
+        "std": 0.0
+      },
+      "adapt_cov95": {
+        "mean": 94.9,
+        "std": 0.0
+      },
+      "base_prom_mae": {
+        "mean": 10.394,
+        "std": 0.0
+      },
+      "adapt_cal_mae": {
+        "mean": 9.214,
+        "std": 0.347
+      },
+      "adapt_raw_mae": {
+        "mean": 12.046,
+        "std": 0.268
+      },
+      "base_real_usd": {
+        "mean": 45.124,
+        "std": 0.0
+      },
+      "adapt_real_usd": {
+        "mean": 35.901,
+        "std": 0.814
+      },
+      "base_appr_usd": {
+        "mean": 6.39,
+        "std": 2.634
+      },
+      "adapt_appr_usd": {
+        "mean": 16.11,
+        "std": 2.929
+      },
+      "base_limits_ok": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "adapt_limits_ok": {
+        "mean": 84.167,
+        "std": 1.665
+      },
+      "base_appr_pct": {
+        "mean": 13.337,
+        "std": 3.819
+      },
+      "adapt_appr_pct": {
+        "mean": 55.277,
+        "std": 7.278
+      },
+      "base_regret": {
+        "mean": 92.196,
+        "std": 0.0
+      },
+      "adapt_regret": {
+        "mean": 43.488,
+        "std": 3.36
+      }
+    },
+    "paper": {
+      "runtime_s": {
+        "mean": 23.766,
+        "std": 0.073
+      },
+      "base_wape": {
+        "mean": 5.542,
+        "std": 0.0
+      },
+      "adapt_wape": {
+        "mean": 4.958,
+        "std": 0.0
+      },
+      "base_cov80_err": {
+        "mean": 5.97,
+        "std": 0.0
+      },
+      "adapt_cov80_err": {
+        "mean": 0.66,
+        "std": 0.0
+      },
+      "adapt_cov95": {
+        "mean": 94.76,
+        "std": 0.0
+      },
+      "base_prom_mae": {
+        "mean": 3.055,
+        "std": 0.0
+      },
+      "adapt_cal_mae": {
+        "mean": 6.275,
+        "std": 0.144
+      },
+      "adapt_raw_mae": {
+        "mean": 5.234,
+        "std": 0.196
+      },
+      "base_real_usd": {
+        "mean": 19.362,
+        "std": 0.0
+      },
+      "adapt_real_usd": {
+        "mean": 14.14,
+        "std": 0.237
+      },
+      "base_appr_usd": {
+        "mean": 2.689,
+        "std": 1.121
+      },
+      "adapt_appr_usd": {
+        "mean": 6.679,
+        "std": 0.651
+      },
+      "base_limits_ok": {
+        "mean": 98.33,
+        "std": 0.0
+      },
+      "adapt_limits_ok": {
+        "mean": 77.777,
+        "std": 0.479
+      },
+      "base_appr_pct": {
+        "mean": 13.89,
+        "std": 4.274
+      },
+      "adapt_appr_pct": {
+        "mean": 55.0,
+        "std": 3.002
+      },
+      "base_regret": {
+        "mean": 90.63,
+        "std": 0.0
+      },
+      "adapt_regret": {
+        "mean": 42.132,
+        "std": 1.319
+      }
+    },
+    "steel": {
+      "runtime_s": {
+        "mean": 24.962,
+        "std": 0.026
+      },
+      "base_wape": {
+        "mean": 35.81,
+        "std": 0.0
+      },
+      "adapt_wape": {
+        "mean": 36.321,
+        "std": 0.0
+      },
+      "base_cov80_err": {
+        "mean": 17.57,
+        "std": 0.0
+      },
+      "adapt_cov80_err": {
+        "mean": 0.07,
+        "std": 0.0
+      },
+      "adapt_cov95": {
+        "mean": 94.79,
+        "std": 0.0
+      },
+      "base_prom_mae": {
+        "mean": 1.487,
+        "std": 0.0
+      },
+      "adapt_cal_mae": {
+        "mean": 1.059,
+        "std": 0.049
+      },
+      "adapt_raw_mae": {
+        "mean": 1.294,
+        "std": 0.066
+      },
+      "base_real_usd": {
+        "mean": 6.533,
+        "std": 0.0
+      },
+      "adapt_real_usd": {
+        "mean": 5.391,
+        "std": 0.247
+      },
+      "base_appr_usd": {
+        "mean": 2.599,
+        "std": 0.091
+      },
+      "adapt_appr_usd": {
+        "mean": 3.736,
+        "std": 0.194
+      },
+      "base_limits_ok": {
+        "mean": 95.0,
+        "std": 0.0
+      },
+      "adapt_limits_ok": {
+        "mean": 93.33,
+        "std": 0.0
+      },
+      "base_appr_pct": {
+        "mean": 33.89,
+        "std": 1.923
+      },
+      "adapt_appr_pct": {
+        "mean": 64.443,
+        "std": 6.364
+      },
+      "base_regret": {
+        "mean": 66.312,
+        "std": 0.0
+      },
+      "adapt_regret": {
+        "mean": 31.002,
+        "std": 5.415
+      }
+    }
+  }
+}

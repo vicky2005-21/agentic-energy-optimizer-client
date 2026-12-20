@@ -1,0 +1,57 @@
+{
+  "plant": "steel_plant_2018.csv",
+  "train_days": 60,
+  "train_range": [
+    "2018-03-02",
+    "2018-04-30"
+  ],
+  "test_days": 30,
+  "test_range": [
+    "2018-05-01",
+    "2018-05-30"
+  ],
+  "seed": 42,
+  "n_episodes": 300,
+  "results": [
+    {
+      "method": "LP / MILP (exact)",
+      "days": 30,
+      "mean_cost_saving_pct": 24.551,
+      "mean_cost_saving_usd": 8.477,
+      "mean_co2_reduction_pct": 3.912,
+      "mean_co2_avoided_kg": 48.71,
+      "hard_limits_pass_pct": 100.0,
+      "median_runtime_ms": 8.74
+    },
+    {
+      "method": "Tabular RL (raw, unchecked)",
+      "days": 30,
+      "mean_cost_saving_pct": 0.095,
+      "mean_cost_saving_usd": -2.078,
+      "mean_co2_reduction_pct": 0.015,
+      "mean_co2_avoided_kg": -14.57,
+      "hard_limits_pass_pct": 6.7,
+      "median_runtime_ms": 0.33
+    },
+    {
+      "method": "Tabular RL + QP projection + Safety",
+      "days": 30,
+      "mean_cost_saving_pct": 6.247,
+      "mean_cost_saving_usd": 0.704,
+      "mean_co2_reduction_pct": 0.341,
+      "mean_co2_avoided_kg": 1.04,
+      "hard_limits_pass_pct": 100.0,
+      "median_runtime_ms": 7.1
+    },
+    {
+      "method": "Rule of thumb (evening -> night)",
+      "days": 30,
+      "mean_cost_saving_pct": 9.112,
+      "mean_cost_saving_usd": 3.818,
+      "mean_co2_reduction_pct": 0.926,
+      "mean_co2_avoided_kg": 14.88,
+      "hard_limits_pass_pct": 100.0,
+      "median_runtime_ms": 6.8
+    }
+  ]
+}

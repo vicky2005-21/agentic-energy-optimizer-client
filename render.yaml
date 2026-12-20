@@ -1,0 +1,18 @@
+# Render Blueprint: production hosting (matches the hosting plan in the specification PDF).
+# Render dashboard -> New -> Blueprint -> pick this repository -> Apply.
+services:
+  - type: web
+    name: energy-scheduling-assistant
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: standard              # 2 GB RAM, 1 CPU, always on (free plan is too small: 512 MB)
+    region: singapore           # closest Render region to India
+    healthCheckPath: /_stcore/health
+    numInstances: 1             # required when a disk is attached
+    disk:
+      name: energy-data
+      mountPath: /app/data/app  # SQLite run history, approvals, audit records
+      sizeGB: 10
+    envVars:
+      - key: ENERGY_APP_DB
+        value: /app/data/app/energy_assistant.db

@@ -1,0 +1,11 @@
+metric,value
+rows,8760
+start,2018-01-01 00:00:00
+end,2018-12-31 23:00:00
+missing_values,0
+duplicate_timestamps,0
+negative_energy_values,0
+avg_energy_load_kwh,137.53
+avg_carbon_intensity_gco2_kwh,399.78
+avg_price_usd_kwh,0.0525
+data_source,steel_germany_2018

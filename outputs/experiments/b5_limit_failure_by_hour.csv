@@ -1,0 +1,45 @@
+system,hour,violation_events,baseline_also_failed_events
+Current System (Phase 1 Fixed),0,5,0
+Current System (Phase 1 Fixed),1,6,1
+Current System (Phase 1 Fixed),2,6,0
+Current System (Phase 1 Fixed),3,5,0
+Current System (Phase 1 Fixed),4,5,0
+Current System (Phase 1 Fixed),5,8,1
+Current System (Phase 1 Fixed),6,8,1
+Current System (Phase 1 Fixed),7,10,1
+Current System (Phase 1 Fixed),8,8,1
+Current System (Phase 1 Fixed),9,7,1
+Current System (Phase 1 Fixed),10,3,1
+Current System (Phase 1 Fixed),11,2,0
+Current System (Phase 1 Fixed),16,1,0
+Current System (Phase 1 Fixed),17,6,0
+Current System (Phase 1 Fixed),18,19,1
+Current System (Phase 1 Fixed),19,20,1
+Current System (Phase 1 Fixed),20,23,1
+Current System (Phase 1 Fixed),21,13,1
+Current System (Phase 1 Fixed),22,14,1
+Current System (Phase 1 Fixed),23,12,1
+Full Closed-Loop MAS (Ours),0,33,14
+Full Closed-Loop MAS (Ours),1,35,17
+Full Closed-Loop MAS (Ours),2,37,21
+Full Closed-Loop MAS (Ours),3,42,23
+Full Closed-Loop MAS (Ours),4,43,21
+Full Closed-Loop MAS (Ours),5,38,21
+Full Closed-Loop MAS (Ours),6,27,18
+Full Closed-Loop MAS (Ours),7,27,15
+Full Closed-Loop MAS (Ours),8,21,6
+Full Closed-Loop MAS (Ours),9,24,7
+Full Closed-Loop MAS (Ours),10,26,11
+Full Closed-Loop MAS (Ours),11,18,8
+Full Closed-Loop MAS (Ours),12,20,7
+Full Closed-Loop MAS (Ours),13,20,6
+Full Closed-Loop MAS (Ours),14,25,6
+Full Closed-Loop MAS (Ours),15,27,11
+Full Closed-Loop MAS (Ours),16,29,9
+Full Closed-Loop MAS (Ours),17,28,10
+Full Closed-Loop MAS (Ours),18,42,4
+Full Closed-Loop MAS (Ours),19,38,2
+Full Closed-Loop MAS (Ours),20,36,1
+Full Closed-Loop MAS (Ours),21,26,5
+Full Closed-Loop MAS (Ours),22,30,4
+Full Closed-Loop MAS (Ours),23,30,9

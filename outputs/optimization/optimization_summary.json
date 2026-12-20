@@ -1,0 +1,20 @@
+{
+  "run_id": "RUN-20261124-124640-aba1",
+  "date": "2018-11-01",
+  "baseline_type": "actual",
+  "alpha_cost": 0.5,
+  "beta_carbon": 0.5,
+  "solver_status": "optimal",
+  "objective": 0.9642669823912657,
+  "shift_fraction_used": 0.2,
+  "safety_attempts": 1,
+  "dual_values": {
+    "min_operating_load": 1.6396655876885201e-12,
+    "max_operating_load": 7.003541203039722e-13,
+    "peak_cap": 1.2345815123753238e-12,
+    "daily_energy_budget": 4.595046829628303e-14,
+    "ramp_limit": 8.511903249225393e-13,
+    "shiftable_load": 0.0005389626281365708,
+    "production_preservation": 0.00023557629988484838
+  }
+}

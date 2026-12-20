@@ -1,0 +1,4 @@
+variant,realised_cost_saving_usd_mean,realised_cost_saving_usd_sd,approved_saving_usd_mean,approved_saving_usd_sd,calibrated_promise_error_usd_mean,calibrated_promise_error_usd_sd,limits_held_pct_mean,limits_held_pct_sd,approval_rate_pct_mean,approval_rate_pct_sd,cumulative_regret_mean,cumulative_regret_sd
+Realised-Reward (C1),12.6748,13.2909,6.4134,5.7495,3.1435,3.1995,91.1333,4.7925,64.5667,10.855,31.4377,12.5174
+Promised-Reward (Ablation),12.3848,12.7932,6.1028,5.4237,4.1491,4.3119,84.7667,6.1025,61.9667,6.4723,34.5658,7.649
+Current System (Fixed),15.6488,16.1878,2.4418,2.2656,3.1261,3.7899,96.1667,3.5519,21.6,8.6633,81.99,9.7439

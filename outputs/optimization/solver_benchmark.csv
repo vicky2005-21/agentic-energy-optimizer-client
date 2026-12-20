@@ -1,0 +1,4 @@
+solver,days_tested,optimal_status_pct,mean_solve_ms,median_solve_ms,p95_solve_ms,mean_objective
+CLARABEL,71,100.0,3.49,3.47,3.67,0.956215
+HIGHS,71,100.0,3.47,3.42,3.54,0.956215
+OSQP,71,100.0,5.41,4.91,9.22,0.956215

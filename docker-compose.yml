@@ -1,0 +1,16 @@
+# Start:  docker compose up -d --build     then open http://localhost:8501
+# Stop:   docker compose down               (run history is kept in the "energy-data" volume)
+services:
+  app:
+    build: .
+    image: energy-scheduling-assistant:1.0
+    container_name: energy-scheduling-assistant
+    ports:
+      - "8501:8501"
+    volumes:
+      - energy-data:/app/data/app      # SQLite run history, approvals, audit records
+    restart: unless-stopped
+    mem_limit: 2g
+
+volumes:
+  energy-data:

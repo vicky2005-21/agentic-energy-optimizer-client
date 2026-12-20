@@ -1,0 +1,5 @@
+planner,limits_held_pct_mean,limits_held_pct_sd,correction_days_pct_mean,correction_days_pct_sd,realised_cost_saving_usd_mean,realised_cost_saving_usd_sd,realised_cost_saving_pct_mean,realised_cost_saving_pct_sd,final_risk_level_mean,final_risk_level_sd
+Nominal LP (risk=0),91.6667,7.7504,97.6667,2.5954,15.9566,18.1748,5.1692,2.8987,0.5,0.0
+Fixed Robust LP (risk=0.50),94.8333,5.2175,97.5,2.6352,15.8672,18.2674,5.1484,2.9772,0.5,0.0
+Fixed Robust LP (risk=0.85),96.3333,4.2736,96.5,2.3863,15.6093,18.0713,5.0475,2.9548,0.85,0.0
+Learned-Risk Robust (C3),96.5,3.9264,96.3333,2.2515,15.5593,18.0396,5.0262,2.9307,0.95,0.0

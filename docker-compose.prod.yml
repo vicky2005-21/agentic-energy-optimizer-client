@@ -1,0 +1,23 @@
+# Production on your own server (VPS) with HTTPS:
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+# Edit deploy/Caddyfile first (put your domain in it).
+services:
+  app:
+    ports: !reset []            # app is reached only through Caddy, not directly
+  caddy:
+    image: caddy:2.10
+    container_name: energy-caddy
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - app
+
+volumes:
+  caddy-data:
+  caddy-config:

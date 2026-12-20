@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "simulated": true,
+  "disclosure": "SIMULATED ENGINEER PREFERENCES — synthetic reviewer profiles used solely to evaluate closed-loop human-in-the-loop preference learning (AG-4.2, C5). Not a real plant operator.",
+  "default_profile": "standard_plant_engineer",
+  "profiles": {
+    "standard_plant_engineer": {
+      "label": "Simulated Plant Engineer (Balanced weekday / Carbon weekend, <=20% flex)",
+      "description": "Rejects aggressive shifting above 20% flexibility or >22% peak load shift; prefers carbon reduction on weekends and cost/balanced operation on weekdays; expects at least 1.0% combined saving.",
+      "max_flexible_pct": 20.0,
+      "max_peak_shift_pct": 22.0,
+      "weekday_preferred_modes": ["cost", "balanced"],
+      "weekend_preferred_modes": ["carbon"],
+      "min_promised_saving_pct": 1.0,
+      "noise_rate": 0.05
+    },
+    "carbon_first_engineer": {
+      "label": "Simulated Sustainability Engineer (Carbon priority, <=20% flex)",
+      "description": "Prioritizes carbon intensity reductions every day; rejects flexibility above 20%.",
+      "max_flexible_pct": 20.0,
+      "max_peak_shift_pct": 20.0,
+      "weekday_preferred_modes": ["carbon", "balanced"],
+      "weekend_preferred_modes": ["carbon"],
+      "min_promised_saving_pct": 0.5,
+      "noise_rate": 0.05
+    },
+    "conservative_ops_engineer": {
+      "label": "Simulated Conservative Operations Engineer (<=10% flex)",
+      "description": "Strongly protects production stability; rejects flexibility above 10% and requires at least 0.5% saving.",
+      "max_flexible_pct": 10.0,
+      "max_peak_shift_pct": 12.0,
+      "weekday_preferred_modes": ["balanced", "cost"],
+      "weekend_preferred_modes": ["balanced", "carbon"],
+      "min_promised_saving_pct": 0.5,
+      "noise_rate": 0.05
+    }
+  }
+}

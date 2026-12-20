@@ -1,0 +1,8 @@
+variant,n_runs,approved_saving_usd_mean,approved_saving_usd_sd,realised_cost_saving_usd_mean,realised_cost_saving_usd_sd,limits_held_pct_mean,limits_held_pct_sd,calibrated_promise_error_usd_mean,calibrated_promise_error_usd_sd,wape_pct_mean,wape_pct_sd,cov80_dist_pp_mean,cov80_dist_pp_sd,approval_rate_pct_mean,approval_rate_pct_sd,cumulative_regret_mean,cumulative_regret_sd
+Full Closed-Loop System,25,6.4134,5.7495,12.6748,13.2909,91.1333,4.7925,3.1435,3.1995,18.7371,9.8184,0.5833,0.4973,64.5667,10.855,31.4377,12.5174
+− Ensemble (Fixed XGB),25,6.807,7.0826,11.9536,12.4013,91.6333,7.0566,3.0799,3.2927,19.5866,9.9101,0.4028,0.1883,67.6667,8.4813,27.7045,9.9848
+− Drift Retraining,25,6.1422,5.3477,12.619,13.2158,91.1667,5.0861,3.0978,3.1261,18.5726,9.6264,0.6319,0.4111,64.2,10.8773,32.2931,12.8187
+− Conformal Intervals,25,6.2587,5.7266,12.2542,12.7858,93.2,5.9448,2.954,3.1716,18.7371,9.8184,12.5556,5.2583,66.9333,10.5264,28.9688,12.4211
+− Risk & Uncertainty,25,6.1516,5.5953,12.6444,13.0832,84.8,4.8727,3.6264,3.5615,18.7371,9.8184,0.5833,0.4973,59.2333,7.9783,38.0956,10.1691
+− Negotiation (Fixed 50/50),25,6.4381,5.6341,12.4944,12.9354,90.5667,5.1242,3.2086,3.2692,18.7371,9.8184,0.5833,0.4973,65.1667,9.1319,31.0561,11.093
+− Preference Bandit,25,3.0459,2.471,15.5812,16.4873,96.5,3.5843,2.2437,1.9887,18.7371,9.8184,0.5833,0.4973,29.2,10.7111,73.1268,12.0857

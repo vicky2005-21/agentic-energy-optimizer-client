@@ -1,0 +1,5 @@
+noise_pct,bandit_approval_pct,fixed_approval_pct,approval_gain_pp,bandit_cum_regret
+0.0,68.11,25.89,42.22,32.98
+5.0,64.22,28.72,35.5,31.76
+10.0,61.67,30.61,31.06,29.47
+20.0,51.72,36.17,15.56,29.4

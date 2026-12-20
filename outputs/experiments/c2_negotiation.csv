@@ -1,0 +1,5 @@
+strategy,plant_days,on_pareto_pct,cost_share_of_ideal_pct,co2_share_of_ideal_pct,min_objective_share_pct,production_score,approval_rate_pct,safety_pass_pct
+Safety-Vetoed Nash (C2),297,100.0,71.7,64.7,60.8,0.645,27.6,100.0
+Fixed 50/50 Balanced,297,99.7,95.0,92.3,90.5,0.813,23.6,100.0
+Cost-Only LP,297,100.0,100.0,78.4,78.4,0.541,26.6,100.0
+Carbon-Only LP,297,100.0,76.1,100.0,76.1,0.542,25.9,100.0

@@ -1,0 +1,5 @@
+method,n_plant_days,ready_days_total,hold_days_total,ready_pct_mean,ready_pct_sd,hold_pct_mean,released_violations_total,released_violations_pct_mean,released_violations_pct_sd,saving_per_day_usd_mean,saving_per_day_usd_sd,saving_per_ready_day_usd,co2_per_day_kg_mean,co2_per_day_kg_sd,solver_calls_per_day_mean,median_runtime_ms_mean,median_runtime_ms_sd
+A — Standard,360,360,0,100.0,0.0,0.0,6,1.67,1.83,29.686,24.83,29.686,197.15,175.95,1.0,8.91,0.42
+B — Detection only,360,14,346,3.89,4.3,96.11,0,0.0,0.0,0.222,0.245,5.697,1.57,1.72,1.0,9.59,0.48
+C — Agent-assisted revision,360,14,346,3.89,4.3,96.11,0,0.0,0.0,0.222,0.245,5.697,1.57,1.72,1.0,9.65,0.48
+D — Centralized robust solver,360,76,284,21.11,9.35,78.89,0,0.0,0.0,3.735,2.333,17.692,28.15,19.68,0.219,0.22,0.01

@@ -1,0 +1,8 @@
+constraint,limit_type,dual_value,binding,relaxation_applied,extra_cost_saving_usd,extra_co2_saving_kg,objective_improvement
+min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+shiftable_load,operational flexibility,0.0003052341644075175,True,shiftable share +10%,0.5380052219968263,1.74821113715484,0.0010042131934426823
+production_preservation,policy (energy band),0.00024195369323284536,True,production floor -1% of baseline energy,2.185298334501937,17.17300778415415,0.009864575634730088

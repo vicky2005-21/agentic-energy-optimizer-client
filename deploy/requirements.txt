@@ -1,0 +1,12 @@
+# What the website imports, at the versions the project was built and tested with (Python 3.13).
+# XGBoost and scikit-learn train a forecast on data uploaded on the 'Try it' page; Matplotlib and
+# joblib are only used offline by the pipeline.
+pandas==3.0.6
+numpy==2.5.4
+cvxpy==1.9.3
+streamlit==1.65.0
+plotly==7.1.0
+xgboost==3.4.1
+scikit-learn==1.9.1
+jinja2==3.1.6  # pandas table styling
+reportlab==5.0.1  # engineering report PDF (Report agent)

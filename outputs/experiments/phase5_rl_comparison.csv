@@ -1,0 +1,5 @@
+method,days,mean_cost_saving_pct,mean_cost_saving_usd,mean_co2_reduction_pct,mean_co2_avoided_kg,hard_limits_pass_pct,median_runtime_ms
+LP / MILP (exact),30,24.551,8.477,3.912,48.71,100.0,8.74
+"Tabular RL (raw, unchecked)",30,0.095,-2.078,0.015,-14.57,6.7,0.33
+Tabular RL + QP projection + Safety,30,6.247,0.704,0.341,1.04,100.0,7.1
+Rule of thumb (evening -> night),30,9.112,3.818,0.926,14.88,100.0,6.8

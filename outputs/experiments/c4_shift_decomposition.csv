@@ -1,0 +1,6 @@
+plant,label,raw_promise_error_usd,calibrated_promise_error_usd,cal_80_coverage_pct,shift_share_pct
+steel,"Steel plant (South Korea, 2018)",1.321,1.016,84.0,52.2
+cement_1,"Cement plant 1 (South Korea, 2019)",9.731,8.59,69.5,48.6
+forge_1,"Forging plant 1 (South Korea, 2019)",0.417,0.47,83.7,43.4
+metal_1,"Metal plant 1 (South Korea, 2019)",1.072,0.906,67.3,41.6
+paper,"Paper mill (South Korea, 2019)",3.183,4.735,81.7,42.6

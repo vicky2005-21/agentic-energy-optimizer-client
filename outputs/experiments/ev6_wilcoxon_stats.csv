@@ -1,0 +1,10 @@
+metric,higher_is_better,n_pairs,full_mean,full_sd,base_mean,base_sd,mean_diff,wilcoxon_stat,p_value,rank_biserial_r,cohens_d,verdict
+approved_saving_usd,True,25,6.4134,5.7495,2.4418,2.2656,3.9716,0.0,0.0,1.0,1.0127,improved (p<0.05)
+realised_cost_saving_usd,True,25,12.6748,13.2909,15.6488,16.1878,-2.974,0.0,0.0,-1.0,-1.0079,worse (p<0.05)
+realised_co2_avoided_kg,True,25,89.0174,97.5971,109.1499,123.7407,-20.1325,0.0,0.0,-1.0,-0.76,worse (p<0.05)
+limits_held_pct,True,25,91.1333,4.7925,96.1667,3.5519,-5.0333,57.5,0.004551,-0.6462,-0.7822,worse (p<0.05)
+calibrated_promise_error_usd,False,25,3.1435,3.1995,3.1261,3.7899,0.0174,140.0,0.560171,-0.1385,0.0135,neutral (ns)
+wape_pct,False,25,18.7371,9.8184,18.8556,9.3571,-0.1185,155.0,0.839353,-0.0462,-0.0836,neutral (ns)
+cov80_dist_pp,False,25,0.5833,0.4973,12.5556,5.2583,-11.9722,0.0,1.1e-05,-1.0,-2.1105,improved (p<0.05)
+approval_rate_pct,True,25,64.5667,10.855,21.6,8.6633,42.9667,0.0,1.2e-05,1.0,4.5736,improved (p<0.05)
+cumulative_regret,False,25,31.4377,12.5174,81.99,9.7439,-50.5523,0.0,0.0,-1.0,-5.1697,improved (p<0.05)

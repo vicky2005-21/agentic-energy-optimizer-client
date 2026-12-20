@@ -1,0 +1,21 @@
+column,type,description
+timestamp,index,"Hourly timestamp (local plant time, hour start)"
+energy_load_kwh,"real (UCI steel plant, 2018)",Total facility energy per hour (kWh): sum of the four 15-minute readings of the steel plant
+continuous_load_kwh,derived,Slow share of load = 0.65 x trailing 24-hour mean of total load
+batch_load_kwh,derived,Pulsed share of load = total minus continuous part (never below 0)
+production_mode,real (UCI steel plant),"Load period from the steel dataset (light_load / medium_load / maximum_load), a fixed time-of-day schedule known in advance"
+process_load_index,derived,Load divided by its median
+batch_active,derived,1 when batch load is above 25 % of its maximum
+reactor_load_pct,derived,Continuous load as % of its 99th percentile
+separator_load_pct,derived,Batch load as % of its 99th percentile
+compressor_load_pct,derived,Total load as % of its 99th percentile
+electricity_price_usd_kwh,"real (German day-ahead market, 2018)","EPEX day-ahead price, bidding zone DE-AT-LU / DE-LU, converted at 1.181 USD/EUR (Energy-Charts, SMARD, CC BY 4.0). Wholesale energy component only"
+carbon_intensity_gco2_kwh,"real (German generation mix, 2018)",Hourly German public net generation by fuel x IPCC AR5 life-cycle emission factors (see config.EMISSION_FACTORS)
+planned_shutdown,reconstructed (production calendar),"1 on planned shutdown days: days other than Sunday with total energy below 40% of the median weekday. Stands in for the plant's own production calendar, which a plant knows a day ahead"
+grid_renewable_share_pct,"real (German generation mix, 2018)",Share of German public net generation from renewable sources
+min_load_kwh,derived,Minimum operating load = 0.9 x 1st percentile of load
+peak_cap_kwh,derived,Peak demand cap = 98th percentile of load
+max_load_kwh,derived,Equipment maximum = 1.15 x peak cap
+ramp_limit_kwh,derived,Max hour-to-hour change = 1.05 x largest observed ramp
+shiftable_load_kwh,derived,Shiftable share = SHIFT_FRACTION x load
+data_source,meta,steel_germany_2018

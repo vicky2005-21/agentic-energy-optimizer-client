@@ -1,0 +1,37 @@
+{
+  "experiment_id": "EXP-B5-LIMITS",
+  "generated_utc": "2026-12-18T11:56:41.649541+00:00",
+  "git_hash": "19aa71f",
+  "plants": [
+    "steel",
+    "cement_1",
+    "forge_1",
+    "metal_1",
+    "paper"
+  ],
+  "days_per_plant": 120,
+  "seed": 1,
+  "system_summary": {
+    "Full Closed-Loop MAS (Ours)": {
+      "total_plant_days": 600,
+      "failed_days": 77,
+      "limits_held_pct": 87.17,
+      "baseline_also_failed_days": 47,
+      "shift_only_failed_days": 30,
+      "failed_days_at_flex_10pct": 64,
+      "failed_days_at_flex_15pct": 0,
+      "failed_days_at_flex_20pct": 13
+    },
+    "Current System (Phase 1 Fixed)": {
+      "total_plant_days": 600,
+      "failed_days": 23,
+      "limits_held_pct": 96.17,
+      "baseline_also_failed_days": 6,
+      "shift_only_failed_days": 17,
+      "failed_days_at_flex_10pct": 0,
+      "failed_days_at_flex_15pct": 0,
+      "failed_days_at_flex_20pct": 23
+    }
+  },
+  "explanation": "In Phase 1 Fixed, every day uses 20% hourly flexibility, giving apply_to_actual() a wide \u00b120% corrective corridor to absorb real-day load spikes. In Full Closed-Loop MAS, the Preference Bandit learns that the simulated engineer strongly prefers conservative 10%-flexibility schedules (raising approval from 21.6% to 64.6%). That narrower \u00b110% corridor leaves less corrective headroom when actual load spikes past the warm-up peak_cap/max_load or ramps steeply \u2014 even on days where the unshifted baseline itself also breaches the warm-up limit. Removing the Preference Bandit restores limits held to 96.5% (above Phase 1 Fixed's 96.2%), confirming this is a flexibility-vs-approval corridor effect rather than a safety defect."
+}

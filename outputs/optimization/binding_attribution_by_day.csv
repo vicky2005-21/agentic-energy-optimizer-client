@@ -1,0 +1,498 @@
+date,constraint,limit_type,dual_value,binding,relaxation_applied,extra_cost_saving_usd,extra_co2_saving_kg,objective_improvement
+2018-10-22,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-10-22,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-10-22,peak_cap,contractual,5.7163042025177414e-05,True,peak cap +10%,0.17866988938817485,0.9022211257229173,0.000701144911288587
+2018-10-22,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-10-22,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-10-22,shiftable_load,operational flexibility,0.0007659877202258513,True,shiftable share +10%,0.7938956017647456,1.6172435527182643,0.0022510661445811486
+2018-10-22,production_preservation,policy (energy band),0.00028903723233199594,True,production floor -1% of baseline energy,2.146596311104588,13.975168993603802,0.009557024853801055
+2018-10-23,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-10-23,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-10-23,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-10-23,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-10-23,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-10-23,shiftable_load,operational flexibility,0.0005964138203030695,True,shiftable share +10%,0.6283107844274127,0.650764970050659,0.001985915420212536
+2018-10-23,production_preservation,policy (energy band),0.00023257202950430615,True,production floor -1% of baseline energy,1.5768719268555742,13.63540714602209,0.010096087783164065
+2018-10-24,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-10-24,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-10-24,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-10-24,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-10-24,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-10-24,shiftable_load,operational flexibility,0.001761701716515517,True,shiftable share +10%,1.0429081692498414,2.7041325637521823,0.003799783635337839
+2018-10-24,production_preservation,policy (energy band),0.000298789027211737,True,production floor -1% of baseline energy,2.2191353220175074,11.249743908534583,0.010558172977808256
+2018-10-25,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-10-25,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-10-25,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-10-25,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-10-25,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-10-25,shiftable_load,operational flexibility,0.0009104347813514412,True,shiftable share +10%,0.8921007358463839,1.727642489298887,0.002649091275536808
+2018-10-25,production_preservation,policy (energy band),0.00024965156331036226,True,production floor -1% of baseline energy,1.9522645840206678,12.140916866173484,0.009126935358604538
+2018-10-26,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-10-26,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-10-26,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-10-26,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-10-26,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-10-26,shiftable_load,operational flexibility,0.0006074857043130248,True,shiftable share +10%,1.180684687535404,1.2917278139991595,0.002387238247497314
+2018-10-26,production_preservation,policy (energy band),0.0002370562865546458,True,production floor -1% of baseline energy,2.3815200677293547,17.32077248542123,0.00948548551862094
+2018-10-27,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-10-27,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-10-27,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-10-27,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-10-27,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-10-27,shiftable_load,operational flexibility,0.0018866679523227656,True,shiftable share +10%,0.5424795114112158,2.302517448791832,0.00318635268557399
+2018-10-27,production_preservation,policy (energy band),0.0004161376256703873,True,production floor -1% of baseline energy,1.4317170683326026,9.29609740441117,0.010121614262735168
+2018-10-28,min_operating_load,physical,6.363060167781311e-05,True,lower bound -10%,0.0,0.0,0.0
+2018-10-28,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-10-28,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-10-28,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-10-28,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-10-28,shiftable_load,operational flexibility,0.0013727591967744464,True,shiftable share +10%,0.02632355852572843,0.09383899562547526,0.0006085918889402464
+2018-10-28,production_preservation,policy (energy band),0.0015687772629988546,True,production floor -1% of baseline energy,0.3463186630222168,2.1415107855471547,0.00999234625826273
+2018-10-29,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-10-29,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-10-29,peak_cap,contractual,8.475273117914775e-06,True,peak cap +10%,0.1331404050019671,-0.16978469836340082,0.0002036080613917468
+2018-10-29,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-10-29,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-10-29,shiftable_load,operational flexibility,0.000816214292026424,True,shiftable share +10%,0.4708781189657998,0.4046733457944356,0.0010622185365551928
+2018-10-29,production_preservation,policy (energy band),0.00024459127892413623,True,production floor -1% of baseline energy,2.6130359207307947,14.948223714610322,0.010218049156931586
+2018-10-30,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-10-30,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-10-30,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-10-30,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-10-30,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-10-30,shiftable_load,operational flexibility,0.0008135662191047463,True,shiftable share +10%,0.773556910991914,0.15605502836865526,0.0022903591593331774
+2018-10-30,production_preservation,policy (energy band),0.00025137215436696374,True,production floor -1% of baseline energy,1.712820109897109,12.12505466391167,0.010154606148553902
+2018-10-31,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-10-31,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-10-31,peak_cap,contractual,1.9932986463264222e-05,True,peak cap +10%,-0.03954362877192352,2.5420328675497785,0.0006205369377056957
+2018-10-31,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-10-31,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-10-31,shiftable_load,operational flexibility,0.0009946301330650974,True,shiftable share +10%,1.4476289427745428,3.437059833363719,0.0033798588186100265
+2018-10-31,production_preservation,policy (energy band),0.00019144075366894726,True,production floor -1% of baseline energy,2.45890254837542,18.87517195724695,0.009266698783870542
+2018-11-01,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-01,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-01,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-01,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-01,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-01,shiftable_load,operational flexibility,0.0005389626281365708,True,shiftable share +10%,0.5380052124551753,1.7482111663507567,0.0016523883919458138
+2018-11-01,production_preservation,policy (energy band),0.00023557629988484838,True,production floor -1% of baseline energy,2.1852996380654304,17.173009967269536,0.009604567289006827
+2018-11-02,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-02,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-02,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-02,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-02,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-02,shiftable_load,operational flexibility,0.0008949957105490989,True,shiftable share +10%,0.7527833988211796,4.5270848266611665,0.002829431643940117
+2018-11-02,production_preservation,policy (energy band),0.0002531311787192812,True,production floor -1% of baseline energy,2.598083035728166,14.600849261018084,0.009448661210536557
+2018-11-03,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-03,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-03,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-03,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-03,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-03,shiftable_load,operational flexibility,0.0006477760212534674,True,shiftable share +10%,0.4316160339708688,0.44714885510143176,0.0013657144482268624
+2018-11-03,production_preservation,policy (energy band),0.0003521874101792393,True,production floor -1% of baseline energy,1.7439513660304442,12.966400287453553,0.009772835312780614
+2018-11-04,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-04,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-04,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-04,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-04,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-04,shiftable_load,operational flexibility,0.0006237608630613241,True,shiftable share +10%,0.22842652750421166,1.313891141517388,0.0010969055121311522
+2018-11-04,production_preservation,policy (energy band),0.00031893828717442156,True,production floor -1% of baseline energy,1.6872894646741088,14.962168316910265,0.00991051961749001
+2018-11-05,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-05,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-05,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-05,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-05,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-05,shiftable_load,operational flexibility,0.0005703451882188755,True,shiftable share +10%,0.6778837222647098,0.6664642050277507,0.00138497162956297
+2018-11-05,production_preservation,policy (energy band),0.00026468065602857613,True,production floor -1% of baseline energy,3.0681736984956274,17.710841163983787,0.010240683852958843
+2018-11-06,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-06,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-06,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-06,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-06,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-06,shiftable_load,operational flexibility,0.0005295238615261479,True,shiftable share +10%,0.5697244034136588,0.7816081000412396,0.0012951166259002056
+2018-11-06,production_preservation,policy (energy band),0.00027453538649863525,True,production floor -1% of baseline energy,2.743548509670063,16.363172452916388,0.009973111194391038
+2018-11-07,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-07,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-07,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-07,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-07,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-07,shiftable_load,operational flexibility,0.000652201716982357,True,shiftable share +10%,0.4838758623567969,1.05473418639167,0.0013684307718951905
+2018-11-07,production_preservation,policy (energy band),0.0003036595815141931,True,production floor -1% of baseline energy,2.4850538685663537,14.768556836490689,0.010136970400197898
+2018-11-08,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-08,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-08,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-08,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-08,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-08,shiftable_load,operational flexibility,0.000607195667515206,True,shiftable share +10%,0.6496245642418899,2.6595630092001556,0.0017651501907804956
+2018-11-08,production_preservation,policy (energy band),0.00025490035337766514,True,production floor -1% of baseline energy,3.09131799241743,17.528222582597436,0.009692227175344903
+2018-11-09,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-09,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-09,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-09,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-09,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-09,shiftable_load,operational flexibility,0.0004622128470536268,True,shiftable share +10%,0.48334575006822433,0.8368841708190757,0.0010526620043497248
+2018-11-09,production_preservation,policy (energy band),0.00025823338584737165,True,production floor -1% of baseline energy,3.067760386956479,18.172259645675922,0.010169424543697958
+2018-11-10,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-10,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-10,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-10,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-10,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-10,shiftable_load,operational flexibility,0.00044011957993175506,True,shiftable share +10%,0.14012803591208467,0.7299097564081194,0.0009292380815227874
+2018-11-10,production_preservation,policy (energy band),0.0003676426943205968,True,production floor -1% of baseline energy,1.385583576271273,8.401024167540072,0.009872086823900728
+2018-11-11,min_operating_load,physical,0.0009107521258090136,True,lower bound -10%,0.01962776796831278,0.01627829050775631,0.0003501900340882047
+2018-11-11,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-11,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-11,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-11,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-11,shiftable_load,operational flexibility,0.0011627008070278228,True,shiftable share +10%,0.0377410060308101,0.0,0.0005921435353255511
+2018-11-11,production_preservation,policy (energy band),0.0013932216905470822,True,production floor -1% of baseline energy,0.2878782354774181,2.1488107136975145,0.009830348291746782
+2018-11-12,min_operating_load,physical,8.825465200763491e-06,True,lower bound -10%,0.0,0.0,0.0
+2018-11-12,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-12,peak_cap,contractual,1.0607400538983305e-05,True,peak cap +10%,0.2146961267868619,0.27057184286150004,0.0004465425442258253
+2018-11-12,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-12,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-12,shiftable_load,operational flexibility,0.0006954109592564131,True,shiftable share +10%,0.5107962638637673,0.8153235211791525,0.0011112622205211586
+2018-11-12,production_preservation,policy (energy band),0.0002531974649579305,True,production floor -1% of baseline energy,3.031341493506716,17.616151774224818,0.010233706220706518
+2018-11-13,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-13,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-13,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-13,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-13,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-13,shiftable_load,operational flexibility,0.0003139224464344835,True,shiftable share +10%,0.9372128209703305,0.6535405991630796,0.0014759085177195042
+2018-11-13,production_preservation,policy (energy band),0.00017986743198663438,True,production floor -1% of baseline energy,3.116943846293225,22.368556048591927,0.009652263189084409
+2018-11-14,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-14,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-14,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-14,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-14,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-14,shiftable_load,operational flexibility,0.0005271370875653542,True,shiftable share +10%,0.8675142760976087,1.9804242433060608,0.001680066139824632
+2018-11-14,production_preservation,policy (energy band),0.00021862525374776316,True,production floor -1% of baseline energy,3.660678248852321,21.401334268147366,0.010092268762305179
+2018-11-15,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-15,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-15,peak_cap,contractual,8.83053421070619e-06,True,peak cap +10%,-0.08829091724521732,1.8971798853590371,0.0002977169861658746
+2018-11-15,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-15,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-15,shiftable_load,operational flexibility,0.00037377690312627606,True,shiftable share +10%,0.5815885938218344,0.597617692721542,0.0009334456984064765
+2018-11-15,production_preservation,policy (energy band),0.00022289228067817412,True,production floor -1% of baseline energy,3.5592075995403434,23.718315438256923,0.010146961219642536
+2018-11-16,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-16,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-16,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-16,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-16,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-16,shiftable_load,operational flexibility,0.000578216371039233,True,shiftable share +10%,0.7978243048957552,2.1239145905094574,0.001921400103478632
+2018-11-16,production_preservation,policy (energy band),0.0002403737529659531,True,production floor -1% of baseline energy,3.17790994571925,17.491948956728265,0.010185148298478053
+2018-11-17,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-17,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-17,peak_cap,contractual,5.1829249205063426e-05,True,peak cap +10%,-0.5449467180708893,7.739151329358265,0.0017467611744184097
+2018-11-17,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-17,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-17,shiftable_load,operational flexibility,0.00020996835257714954,True,shiftable share +10%,0.35552822745654566,0.05356595610601289,0.0006822485968707159
+2018-11-17,production_preservation,policy (energy band),0.00021621674836373963,True,production floor -1% of baseline energy,2.3483863793460387,15.894686180174858,0.01005519163105828
+2018-11-18,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-18,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-18,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-18,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-18,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-18,shiftable_load,operational flexibility,0.00034739621486621985,True,shiftable share +10%,0.09372868057455719,0.3806433314015294,0.0005817274158768093
+2018-11-18,production_preservation,policy (energy band),0.0004346556840046487,True,production floor -1% of baseline energy,1.1696848559547703,9.432174864343551,0.009929513896705267
+2018-11-19,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-19,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-19,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-19,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-19,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-19,shiftable_load,operational flexibility,0.0005235660299765417,True,shiftable share +10%,0.21395775762852054,0.5793922563727847,0.0008254854947251644
+2018-11-19,production_preservation,policy (energy band),0.0003152278318172998,True,production floor -1% of baseline energy,1.9836652346065193,10.61815460903847,0.010134626889225284
+2018-11-20,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-20,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-20,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-20,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-20,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-20,shiftable_load,operational flexibility,0.0009894776795953447,True,shiftable share +10%,0.40202113529639405,1.122601247277089,0.001808548688055911
+2018-11-20,production_preservation,policy (energy band),0.0003479163832608604,True,production floor -1% of baseline energy,1.7338715611790008,9.164219435414338,0.010189903569335246
+2018-11-21,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-21,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-21,peak_cap,contractual,3.7500074351688912e-06,True,peak cap +10%,0.0,0.0,0.0
+2018-11-21,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-21,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-21,shiftable_load,operational flexibility,0.0004453274202321039,True,shiftable share +10%,0.7255926303112119,1.1460626608322855,0.001289803041732429
+2018-11-21,production_preservation,policy (energy band),0.00019885554273183046,True,production floor -1% of baseline energy,3.490181315629002,21.07651736606681,0.009872573707265464
+2018-11-22,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-22,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-22,peak_cap,contractual,1.7181509791425364,True,peak cap +10%,1.062391493091809,-0.46046929608655773,0.0008839685300261468
+2018-11-22,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-22,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-22,shiftable_load,operational flexibility,1.7186409525221436,True,shiftable share +10%,1.577704791621386,0.27098031265313693,0.0014893130178087466
+2018-11-22,production_preservation,policy (energy band),0.00018886913019187818,True,production floor -1% of baseline energy,6.030010350166094,26.342863558777026,0.010372338972332917
+2018-11-23,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-23,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-23,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-23,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-23,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-23,shiftable_load,operational flexibility,0.0005133239370325422,True,shiftable share +10%,1.3570395625487208,0.10703686310398552,0.0013930434178909268
+2018-11-23,production_preservation,policy (energy band),0.0002163987139038666,True,production floor -1% of baseline energy,5.295467885232995,25.16783188528734,0.010370426765812124
+2018-11-24,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-24,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-24,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-24,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-24,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-24,shiftable_load,operational flexibility,0.0011844071836690437,True,shiftable share +10%,0.28886904602197205,-0.07747930943139636,0.0013110489056504804
+2018-11-24,production_preservation,policy (energy band),0.0006450000371096949,True,production floor -1% of baseline energy,0.9705498118081266,7.557532469717785,0.009586595697438804
+2018-11-25,min_operating_load,physical,0.0012580878593785594,True,lower bound -10%,0.0,0.03543502949139565,0.00017453395830058227
+2018-11-25,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-25,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-25,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-25,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-25,shiftable_load,operational flexibility,0.0024533205101558726,True,shiftable share +10%,0.019190616537475336,0.031333744827719556,0.0006076242440526958
+2018-11-25,production_preservation,policy (energy band),0.003248226032045703,True,production floor -1% of baseline energy,0.1865148108854271,1.4330130358635529,0.009797914338961156
+2018-11-26,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-26,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-26,peak_cap,contractual,1.3423217731026378e-05,True,peak cap +10%,0.11880419970538014,0.2811570801288781,0.00023451977800492685
+2018-11-26,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-26,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-26,shiftable_load,operational flexibility,0.0008086181467214464,True,shiftable share +10%,0.696242623637886,0.9781606917806585,0.0011891654175431032
+2018-11-26,production_preservation,policy (energy band),0.0002655622434806042,True,production floor -1% of baseline energy,3.8310675042001208,17.53912687032448,0.009906396091224456
+2018-11-27,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-27,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-27,peak_cap,contractual,1.4031357939056586,True,peak cap +10%,0.0,0.0,0.0
+2018-11-27,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-27,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-27,shiftable_load,operational flexibility,1.4036776355795293,True,shiftable share +10%,1.3168497291605377,0.7598329412185194,0.0014691619792930322
+2018-11-27,production_preservation,policy (energy band),0.00020536117390783682,True,production floor -1% of baseline energy,5.193781816236083,26.410581377374456,0.010300759160015938
+2018-11-28,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-28,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-28,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-28,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-28,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-28,shiftable_load,operational flexibility,0.00036377556014558415,True,shiftable share +10%,0.5555897619064467,0.745456216800676,0.0011932473482947348
+2018-11-28,production_preservation,policy (energy band),0.00022353935166053162,True,production floor -1% of baseline energy,2.77524260801556,16.99025750520923,0.0098785928610714
+2018-11-29,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-29,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-29,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-29,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-29,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-29,shiftable_load,operational flexibility,0.0004973283419061505,True,shiftable share +10%,0.4015765867926291,0.9957407560837055,0.001139824198223116
+2018-11-29,production_preservation,policy (energy band),0.00025200563309453233,True,production floor -1% of baseline energy,2.7314572008871494,13.853912767365955,0.010327200649050683
+2018-11-30,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-11-30,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-11-30,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-11-30,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-11-30,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-11-30,shiftable_load,operational flexibility,0.0008065093913032823,True,shiftable share +10%,0.4371051669082817,1.7934229446705103,0.0015279787741309114
+2018-11-30,production_preservation,policy (energy band),0.0003046558284163782,True,production floor -1% of baseline energy,2.7683668109264374,13.551538194156137,0.010477008811233368
+2018-12-01,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-01,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-01,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-01,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-01,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-01,shiftable_load,operational flexibility,0.0016127544729390097,True,shiftable share +10%,0.23221348079586335,0.12634812566318487,0.0015000019320244862
+2018-12-01,production_preservation,policy (energy band),0.0006868417297796001,True,production floor -1% of baseline energy,0.834863306637132,5.150818686127764,0.00975353870965312
+2018-12-02,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-02,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-02,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-02,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-02,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-02,shiftable_load,operational flexibility,0.007923866793595457,True,shiftable share +10%,0.062455244324469916,0.17741809991056812,0.002847394305978579
+2018-12-02,production_preservation,policy (energy band),0.00227886391974565,True,production floor -1% of baseline energy,0.1551158436804343,1.094992336469872,0.009901622025646484
+2018-12-03,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-03,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-03,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-03,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-03,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-03,shiftable_load,operational flexibility,0.0012523583604340765,True,shiftable share +10%,0.29044531285146036,1.6906307232410427,0.001673552488708152
+2018-12-03,production_preservation,policy (energy band),0.0003389497941953153,True,production floor -1% of baseline energy,1.8185764178487887,9.180195422129259,0.009763564243877365
+2018-12-04,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-04,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-04,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-04,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-04,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-04,shiftable_load,operational flexibility,0.0011057876842142625,True,shiftable share +10%,0.7827577798246352,2.6085504740406122,0.0027490114429516987
+2018-12-04,production_preservation,policy (energy band),0.0002733475819505285,True,production floor -1% of baseline energy,2.054944330363355,12.969883777992209,0.009536741444480357
+2018-12-05,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-05,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-05,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-05,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-05,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-05,shiftable_load,operational flexibility,0.0006713287077436369,True,shiftable share +10%,0.38211370903226793,1.1143475375697562,0.001161468682421729
+2018-12-05,production_preservation,policy (energy band),0.00031346411051471625,True,production floor -1% of baseline energy,2.6705679672011797,14.102610726657986,0.010322160378675616
+2018-12-06,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-06,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-06,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-06,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-06,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-06,shiftable_load,operational flexibility,0.0008839012490989625,True,shiftable share +10%,0.5643764467016581,1.8311857303590386,0.0018648740391778995
+2018-12-06,production_preservation,policy (energy band),0.0003014742515627554,True,production floor -1% of baseline energy,2.5010109402215903,13.585152183967011,0.010300424314111045
+2018-12-07,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-07,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-07,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-07,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-07,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-07,shiftable_load,operational flexibility,0.0010649973981665156,True,shiftable share +10%,0.5225471657118419,1.1754899398855514,0.0020608826856216567
+2018-12-07,production_preservation,policy (energy band),0.00031191940218453233,True,production floor -1% of baseline energy,1.8902806290760452,9.736996428715202,0.01034905863275104
+2018-12-08,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-08,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-08,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-08,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-08,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-08,shiftable_load,operational flexibility,0.00277767940885226,True,shiftable share +10%,0.35961058351938036,-0.0815235258317557,0.004979338809019351
+2018-12-08,production_preservation,policy (energy band),0.00042613389120350887,True,production floor -1% of baseline energy,0.33164032692991796,3.598980934311953,0.009679669682568948
+2018-12-09,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-09,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-09,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-09,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-09,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-09,shiftable_load,operational flexibility,0.06395294918705122,True,shiftable share +10%,0.18935495531790436,-0.021343562918843872,0.02909336326437617
+2018-12-09,production_preservation,policy (energy band),0.0004626352386833519,True,production floor -1% of baseline energy,0.0,0.576502468076967,0.0015535726375128789
+2018-12-10,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-10,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-10,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-10,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-10,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-10,shiftable_load,operational flexibility,0.0017631488601361654,True,shiftable share +10%,0.31072964206813936,0.42652128769691444,0.0013048921273772773
+2018-12-10,production_preservation,policy (energy band),0.00037278568880587805,True,production floor -1% of baseline energy,1.5655750767059544,7.847859974533549,0.010311377825397594
+2018-12-11,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-11,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-11,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-11,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-11,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-11,shiftable_load,operational flexibility,0.0011092834008158744,True,shiftable share +10%,0.9001200569517209,3.0105803398512307,0.0025912805606636002
+2018-12-11,production_preservation,policy (energy band),0.00026550460082214937,True,production floor -1% of baseline energy,2.649513364721315,16.710880161796695,0.010125109897422324
+2018-12-12,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-12,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-12,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-12,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-12,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-12,shiftable_load,operational flexibility,0.0006098837291495381,True,shiftable share +10%,0.9242236158914352,0.4914916911332057,0.0013997932781862898
+2018-12-12,production_preservation,policy (energy band),0.00025564948175019685,True,production floor -1% of baseline energy,3.7889728277868926,20.540264927690487,0.010326651803219788
+2018-12-13,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-13,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-13,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-13,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-13,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-13,shiftable_load,operational flexibility,0.00048482289540836495,True,shiftable share +10%,0.722284042567253,0.4122426274921054,0.0011560764882372343
+2018-12-13,production_preservation,policy (energy band),0.00024930360068141377,True,production floor -1% of baseline energy,3.6369171137571925,18.94641883819463,0.010187601877544306
+2018-12-14,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-14,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-14,peak_cap,contractual,5.929859935477246e-06,True,peak cap +10%,0.04000610542391314,0.8030099897687251,0.00019908108444444128
+2018-12-14,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-14,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-14,shiftable_load,operational flexibility,0.0004735254064414076,True,shiftable share +10%,0.9210317967537662,0.16510514262381548,0.0010118912922071344
+2018-12-14,production_preservation,policy (energy band),0.00020535209922149176,True,production floor -1% of baseline energy,4.968594467526145,26.068545465030184,0.010366527715060636
+2018-12-15,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-15,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-15,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-15,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-15,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-15,shiftable_load,operational flexibility,0.0011829002376051686,True,shiftable share +10%,0.15554095600509754,0.1402551128264804,0.0008396166202978561
+2018-12-15,production_preservation,policy (energy band),0.0006302077054740357,True,production floor -1% of baseline energy,0.9678061931909951,8.315886093985569,0.009901281419558372
+2018-12-16,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-16,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-16,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-16,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-16,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-16,shiftable_load,operational flexibility,0.0016825327287567718,True,shiftable share +10%,0.2839296758071157,2.195887541288357,0.0020920316795867144
+2018-12-16,production_preservation,policy (energy band),0.00042619633539605115,True,production floor -1% of baseline energy,1.3497023161680488,9.799535098632532,0.009635480399779572
+2018-12-17,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-17,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-17,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-17,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-17,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-17,shiftable_load,operational flexibility,0.0005739309916003549,True,shiftable share +10%,0.4044490290598617,-0.1469932703082577,0.0007694853993311934
+2018-12-17,production_preservation,policy (energy band),0.0003685803159007955,True,production floor -1% of baseline energy,2.582192805598112,13.471539513791413,0.010200914801771543
+2018-12-18,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-18,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-18,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-18,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-18,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-18,shiftable_load,operational flexibility,0.000561005064041407,True,shiftable share +10%,0.43045636747149274,1.3588342360690149,0.0011318967600800756
+2018-12-18,production_preservation,policy (energy band),0.0002633613226405711,True,production floor -1% of baseline energy,2.9954798542443655,17.218789668935415,0.010140018872568324
+2018-12-19,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-19,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-19,peak_cap,contractual,6.955684186762957e-06,True,peak cap +10%,-0.11773436575913365,1.618195762522646,0.00025809330124371144
+2018-12-19,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-19,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-19,shiftable_load,operational flexibility,0.000863100331615821,True,shiftable share +10%,0.7837868210606302,2.8758903377349725,0.001963364100822651
+2018-12-19,production_preservation,policy (energy band),0.00024024488130646043,True,production floor -1% of baseline energy,3.5791641956349167,19.73612910035513,0.01074688785155331
+2018-12-20,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-20,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-20,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-20,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-20,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-20,shiftable_load,operational flexibility,0.0006110093491525997,True,shiftable share +10%,0.49487559252014535,0.49292430065042936,0.0011610224590881124
+2018-12-20,production_preservation,policy (energy band),0.00029745949279447637,True,production floor -1% of baseline energy,2.6683633914034033,14.765681887113033,0.010344030472259402
+2018-12-21,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-21,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-21,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-21,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-21,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-21,shiftable_load,operational flexibility,0.0009541693767555898,True,shiftable share +10%,0.30256142698470967,1.88854165099076,0.0019311516247489946
+2018-12-21,production_preservation,policy (energy band),0.0003348476217342309,True,production floor -1% of baseline energy,1.8274622195287407,8.566853143134836,0.009976984211130357
+2018-12-22,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-22,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-22,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-22,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-22,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-22,shiftable_load,operational flexibility,0.016089190033791088,True,shiftable share +10%,0.5152439841387668,1.1008345613443566,0.010691031825091457
+2018-12-22,production_preservation,policy (energy band),0.0008398903012904537,True,production floor -1% of baseline energy,0.18358443191888085,2.3939260881120674,0.007866876833842462
+2018-12-23,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-23,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-23,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-23,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-23,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-23,shiftable_load,operational flexibility,0.014547881789315252,True,shiftable share +10%,0.11112976309502542,0.32744699096201657,0.004410222383951501
+2018-12-23,production_preservation,policy (energy band),0.0026129487197869617,True,production floor -1% of baseline energy,0.18863616771148273,1.044896232197928,0.009626887175111953
+2018-12-24,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-24,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-24,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-24,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-24,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-24,shiftable_load,operational flexibility,0.001161409586042207,True,shiftable share +10%,0.09265698730872884,0.603765981006859,0.0007715174812326087
+2018-12-24,production_preservation,policy (energy band),0.00047365383652638943,True,production floor -1% of baseline energy,1.3487488680263766,7.328391206638344,0.010221440445405516
+2018-12-25,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-25,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-25,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-25,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-25,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-25,shiftable_load,operational flexibility,0.018483732260003813,True,shiftable share +10%,0.23352812957093683,0.0,0.009547690881093418
+2018-12-25,production_preservation,policy (energy band),0.0010381860145815618,True,production floor -1% of baseline energy,0.07335972860970763,1.8002486429824103,0.008102239108223941
+2018-12-26,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-26,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-26,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-26,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-26,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-26,shiftable_load,operational flexibility,0.001808188609763186,True,shiftable share +10%,0.22221937100707123,0.8125168062704233,0.0013556701832280194
+2018-12-26,production_preservation,policy (energy band),0.0004429295965752991,True,production floor -1% of baseline energy,1.4107278536602053,6.942665477128912,0.00985919899347687
+2018-12-27,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-27,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-27,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-27,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-27,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-27,shiftable_load,operational flexibility,0.0006523225227482627,True,shiftable share +10%,0.37474288283178225,1.3105819853944922,0.0013472885097352005
+2018-12-27,production_preservation,policy (energy band),0.0003197457786186224,True,production floor -1% of baseline energy,2.3841146522336487,11.613246100157085,0.009925919361966185
+2018-12-28,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-28,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-28,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-28,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-28,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-28,shiftable_load,operational flexibility,0.000571028474258191,True,shiftable share +10%,0.2495585846728261,0.3805424793895327,0.0008557795376654687
+2018-12-28,production_preservation,policy (energy band),0.00040185810431718407,True,production floor -1% of baseline energy,1.98282496460223,10.016978281836941,0.010166869718064242
+2018-12-29,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-29,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-29,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-29,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-29,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-29,shiftable_load,operational flexibility,0.004261236110140837,True,shiftable share +10%,0.08884804070113717,0.29713782692815016,0.001597661256831251
+2018-12-29,production_preservation,policy (energy band),0.0013702225890738458,True,production floor -1% of baseline energy,0.42449208575607855,2.7415331069128115,0.010258353556889976
+2018-12-30,min_operating_load,physical,0.001205827978679936,True,lower bound -10%,0.0,0.02979901494595083,0.00021584296581278473
+2018-12-30,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-30,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-30,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-30,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-30,shiftable_load,operational flexibility,0.02962665836589619,True,shiftable share +10%,0.16508797752369553,0.3525419466426314,0.008162172505852938
+2018-12-30,production_preservation,policy (energy band),0.003461143880578207,True,production floor -1% of baseline energy,0.1984320157452757,0.7566334915915576,0.011740200893922914
+2018-12-31,min_operating_load,physical,0.0,False,lower bound -10%,0.0,0.0,0.0
+2018-12-31,max_operating_load,physical,0.0,False,upper bound +10%,0.0,0.0,0.0
+2018-12-31,peak_cap,contractual,0.0,False,peak cap +10%,0.0,0.0,0.0
+2018-12-31,daily_energy_budget,policy (energy band),0.0,False,daily energy budget +1% of baseline energy,0.0,0.0,0.0
+2018-12-31,ramp_limit,physical,0.0,False,ramp limit +10%,0.0,0.0,0.0
+2018-12-31,shiftable_load,operational flexibility,0.006929193134925933,True,shiftable share +10%,0.05230842016663928,0.2027580103775648,0.0019757844645442724
+2018-12-31,production_preservation,policy (energy band),0.0028700436021397006,True,production floor -1% of baseline energy,0.2332868814860447,1.1423858159090088,0.009731743657504177

@@ -1,0 +1,2 @@
+Ten South Korean manufacturing factories, 1 March - 30 September 2019, hourly.
+J. Kim et al., 'Datasets on South Korean manufacturing factories' electricity consumption and demand response participation', Scientific Data 9, 227 (2022). Data: figshare, doi:10.6084/m9.figshare.14822256. Licence CC BY 4.0. Converted from one-minute readings to hourly means by scripts/build_samples.py.

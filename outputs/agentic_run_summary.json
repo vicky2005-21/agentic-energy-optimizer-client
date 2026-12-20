@@ -1,0 +1,47 @@
+{
+  "generated_utc": "2026-11-24T12:46:40+00:00",
+  "n_agents": 9,
+  "pipeline_status": "success",
+  "total_seconds": 72.4,
+  "latest_run_id": "RUN-20261124-124640-aba1",
+  "latest_recommendation_status": "PASS",
+  "demo_date": "2018-11-01",
+  "data_source": "steel_germany_2018",
+  "forecast": {
+    "primary_feature_set": "uniform_calendar",
+    "xgboost_mape_pct": 39.22781721083484,
+    "xgboost_r2": 0.6799196385287187
+  },
+  "steps": [
+    {
+      "agent": "Data Agent",
+      "status": "success",
+      "seconds": 1.0
+    },
+    {
+      "agent": "Feature Engineering Agent",
+      "status": "success",
+      "seconds": 0.1
+    },
+    {
+      "agent": "Forecasting Agent",
+      "status": "success",
+      "seconds": 59.9
+    },
+    {
+      "agent": "Optimization Agent (multi-day study)",
+      "status": "success",
+      "seconds": 10.5
+    },
+    {
+      "agent": "Carbon + Constraint + Audit Agents (demo day)",
+      "status": "success",
+      "seconds": 0.2
+    },
+    {
+      "agent": "Report Agent",
+      "status": "success",
+      "seconds": 0.6
+    }
+  ]
+}

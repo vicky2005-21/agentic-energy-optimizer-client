@@ -1,0 +1,12 @@
+.git
+.venv
+venv
+.pytest_cache
+**/__pycache__
+**/*.pyc
+**/.DS_Store
+deploy/space_build
+data/app
+data/raw/household_power_consumption.txt
+data/raw/*.zip
+*.zip
